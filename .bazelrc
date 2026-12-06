@@ -1,0 +1,4 @@
+# .bazelrc 只在 workspace 根目录生效，子目录下的同名文件不会被读取。
+# step4：用 select 切换问候语语言，config 名加前缀避免影响其他步骤。
+# 用法：bazel run --config=step4-en //step4/main:hello-world
+build:step4-en --define lang=en
