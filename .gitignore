@@ -1,0 +1,2 @@
+# Bazel 输出目录及其便捷符号链接（bazel-bin、bazel-out、bazel-testlogs 等）
+/bazel-*
